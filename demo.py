@@ -2,7 +2,7 @@ n=int(input("Enter the number: "))
 if(n%2==0):
     {
 
-        print("the number is even")
+        print("even")
     }
 else:
     {
